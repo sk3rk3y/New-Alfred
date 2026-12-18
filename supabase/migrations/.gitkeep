@@ -1,0 +1,2 @@
+# Supabase SQL migrations will be placed here.
+# Phase 3 will add: conversations, messages, memories (with pgvector), tasks, audit_log
